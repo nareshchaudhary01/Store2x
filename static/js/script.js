@@ -1,0 +1,1 @@
+console.log("Store2X Loaded Successfully");         
