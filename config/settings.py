@@ -47,9 +47,22 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     # Local Apps
-    "core",
-    "accounts",
-    "stores",
+    'core',
+    'accounts',
+
+    'organizations',
+    'stores',
+
+    'catalog',
+    'inventory',
+
+    'customers',
+    'suppliers',
+
+    'sales',
+    'purchases',
+
+    'reports',
 ]
 
 MIDDLEWARE = [
@@ -92,6 +105,7 @@ DATABASES = {
 
 # Password validation
 # https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators
+AUTH_USER_MODEL = "accounts.User"
 
 AUTH_PASSWORD_VALIDATORS = [
     {
